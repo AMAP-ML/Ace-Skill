@@ -1,3 +1,5 @@
+
+
 # Ace-Skill: Bootstrapping Multimodal Agents with Prioritized and Clustered Evolution
 
 ![Ace-Skill pipeline](assets/pipeline.png)
@@ -100,12 +102,12 @@ Generate the `doc_id → cluster_id` mapping that the clustered organizer relies
 
 ```bash
 python eval/cluster.py \
-    benchmark/TIR-Bench/train.json \
-    benchmark/TIR-Bench/test.json \
+    benchmark/TIR-Bench/train_shuffled.json \
+    benchmark/TIR-Bench/test_shuffled.json \
     -k 5
 ```
 
-This produces `train_doc_id_to_cluster.json` and `test_doc_id_to_cluster.json` in the same directory; `run_ace_skill.sh` will look for these files automatically.
+This produces `train_shuffled_doc_id_to_cluster.json` and `test_shuffled_doc_id_to_cluster.json` in the same directory; `run_ace_skill.sh` will look for these files automatically.
 
 ### 3. Train / Inference
 
@@ -146,4 +148,3 @@ If you find Ace-Skill useful in your research, please cite:
   url={https://arxiv.org/abs/2605.08887},
 }
 ```
-
